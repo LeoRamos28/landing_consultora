@@ -1,278 +1,460 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>RRS Consulting Software</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RRS Consulting Software</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    ```
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
+      :root {
+        --azul-oscuro: #061124;
+        --azul-principal: #0d3c8f;
+        --azul-brillante: #1e6cff;
+        --naranja: #ff8c00;
+        --dorado: #ffd166;
+        --gris-fondo: #f4f6fa;
+      }
 
-        body {
-            background: #f4f6fa;
-            color: #1b1b1b;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
 
-        /* NAVBAR */
-        header {
-            background: linear-gradient(135deg, #0a1f44, #0d3c8f);
-            color: white;
-            padding: 15px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+      body {
+        background: var(--gris-fondo);
+        color: #1b1b1b;
+      }
 
-        .logo {
-            display: flex;
-            flex-direction: column;
-            line-height: 1.1;
-        }
+      header {
+        background: linear-gradient(
+          135deg,
+          var(--azul-oscuro),
+          var(--azul-principal)
+        );
+        color: white;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
 
-        .logo-main {
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: 2px;
-        }
+      .logo {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
 
-        .logo-sub {
-            font-size: 11px;
-            letter-spacing: 3px;
-            opacity: 0.8;
-        }
+      .logo-main {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-            font-weight: 500;
-        }
+      .logo-sub {
+        font-size: 11px;
+        letter-spacing: 3px;
+        opacity: 0.8;
+      }
 
-        nav a:hover {
-            color: #ffd166;
-        }
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-weight: 500;
+      }
 
-        /* HERO */
-        .hero {
-            background: linear-gradient(135deg, #0a1f44, #0d3c8f);
-            color: white;
-            padding: 100px 40px;
-            text-align: center;
-        }
+      nav a:hover {
+        color: var(--dorado);
+      }
 
+      .hero {
+        background: linear-gradient(
+          135deg,
+          var(--azul-oscuro),
+          var(--azul-principal)
+        );
+        color: white;
+        padding: 110px 40px;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 18px;
+        opacity: 0.9;
+        max-width: 700px;
+        margin: auto;
+        margin-bottom: 30px;
+      }
+
+      .btn {
+        background: linear-gradient(90deg, #ff8c00, #ffd166);
+        border: none;
+        padding: 14px 28px;
+        border-radius: 30px;
+        color: #0a1f44;
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      .section {
+        padding: 80px 40px;
+        text-align: center;
+      }
+
+      .section h2 {
+        font-size: 36px;
+        margin-bottom: 40px;
+        color: var(--azul-principal);
+      }
+
+      .services,
+      .targets,
+      .steps,
+      .team {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+      }
+
+      .card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        width: 280px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        text-align: left;
+      }
+
+      .card h3 {
+        margin-bottom: 15px;
+        color: var(--azul-principal);
+      }
+
+      .about {
+        background: white;
+        padding: 80px 40px;
+        text-align: center;
+      }
+
+      .about p {
+        max-width: 800px;
+        margin: auto;
+        line-height: 1.7;
+      }
+
+      .contact {
+        background: var(--azul-oscuro);
+        color: white;
+        padding: 80px 40px;
+        text-align: center;
+      }
+
+      .contact form {
+        max-width: 500px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 30px;
+      }
+
+      .contact input,
+      .contact textarea {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+
+      .contact textarea {
+        resize: none;
+        height: 120px;
+      }
+
+      .contact button {
+        background: linear-gradient(90deg, #ff8c00, #ffd166);
+        border: none;
+        padding: 12px;
+        border-radius: 30px;
+        font-weight: 600;
+        cursor: pointer;
+        color: rgb(0, 0, 0);
+      }
+
+      footer {
+        background: #030d1f;
+        color: white;
+        padding: 50px 40px 20px;
+      }
+
+      .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 30px;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .footer-col {
+        flex: 1;
+        min-width: 200px;
+      }
+
+      .footer-col h3 {
+        margin-bottom: 10px;
+      }
+
+      .footer-col h4 {
+        margin-bottom: 10px;
+        color: var(--dorado);
+      }
+
+      .footer-col a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .footer-col a:hover {
+        color: var(--dorado);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 13px;
+        opacity: 0.8;
+      }
+
+      @media (max-width: 768px) {
         .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
+          font-size: 32px;
         }
-
-        .hero p {
-            font-size: 18px;
-            opacity: 0.9;
-            max-width: 700px;
-            margin: auto;
-            margin-bottom: 30px;
+        .services,
+        .targets,
+        .steps,
+        .team {
+          flex-direction: column;
+          align-items: center;
         }
-
-        .btn {
-            background: linear-gradient(90deg, #ff8c00, #ffd166);
-            border: none;
-            padding: 14px 28px;
-            border-radius: 30px;
-            color: #0a1f44;
-            font-weight: 600;
-            cursor: pointer;
-            font-size: 16px;
+        .footer-container {
+          flex-direction: column;
+          text-align: center;
         }
-
-        .section {
-            padding: 80px 40px;
-            text-align: center;
-        }
-
-        .section h2 {
-            font-size: 36px;
-            margin-bottom: 40px;
-            color: #0a1f44;
-        }
-
-        .services {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 30px;
-        }
-
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            width: 300px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-            text-align: left;
-        }
-
-        .card h3 {
-            margin-bottom: 15px;
-            color: #0d3c8f;
-        }
-
-        .about {
-            background: white;
-            padding: 80px 40px;
-            text-align: center;
-        }
-
-        .about p {
-            max-width: 800px;
-            margin: auto;
-            line-height: 1.7;
-        }
-
-        /* CONTACTO */
-        .contact {
-            background: #0a1f44;
-            color: white;
-            padding: 80px 40px;
-            text-align: center;
-        }
-
-        .contact form {
-            max-width: 500px;
-            margin: auto;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            margin-top: 30px;
-        }
-
-        .contact input,
-        .contact textarea {
-            padding: 12px;
-            border: none;
-            border-radius: 8px;
-            font-size: 14px;
-        }
-
-        .contact textarea {
-            resize: none;
-            height: 120px;
-        }
-
-        .contact button {
-            background: linear-gradient(90deg, #ff8c00, #ffd166);
-            border: none;
-            padding: 12px;
-            border-radius: 30px;
-            font-weight: 600;
-            cursor: pointer;
-        }
-
-        footer {
-            background: #06142c;
-            color: white;
-            padding: 30px;
-            text-align: center;
-            font-size: 14px;
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 32px;
-            }
-            .services {
-                flex-direction: column;
-                align-items: center;
-            }
-        }
+      }
     </style>
-</head>
-<body>
-
-<header>
-    <div class="logo">
+    ```
+  </head>
+  <body>
+    <header>
+      <div class="logo">
         <div class="logo-main">RRS</div>
         <div class="logo-sub">SOFTWARE CONSULTING</div>
-    </div>
-    <nav>
+      </div>
+      <nav>
         <a href="#">Inicio</a>
-        <a href="#">Servicios</a>
-        <a href="#">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#metodo">Metodología</a>
+        <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
-    </nav>
-</header>
+      </nav>
+    </header>
 
-<section class="hero">
-    <h1>Soluciones tecnológicas para empresas</h1>
-    <p>
-        Desarrollo de software, soporte técnico y capacitación en ciberseguridad
-        para pymes, instituciones y organizaciones.
-    </p>
-    <button class="btn" onclick="scrollToContact()">Solicitar asesoramiento</button>
-</section>
+    <section class="hero">
+      <h1>Soluciones tecnológicas para empresas e instituciones</h1>
+      <p>
+        Soporte técnico, desarrollo de software y capacitación en ciberseguridad
+        para organizaciones que necesitan resultados concretos.
+      </p>
+      <button class="btn" onclick="scrollToContact()">
+        Solicitar asesoramiento
+      </button>
+    </section>
 
-<section class="section">
-    <h2>Servicios</h2>
-    <div class="services">
+    <section class="section" id="servicios">
+      <h2>Servicios</h2>
+      <div class="services">
         <div class="card">
-            <h3>Soporte Técnico</h3>
-            <p>Análisis de sistemas, detección de fallas y soluciones técnicas.</p>
+          <h3>Soporte Técnico</h3>
+          <p>
+            Análisis de sistemas, detección de fallas y soluciones técnicas.
+          </p>
         </div>
-
         <div class="card">
-            <h3>Desarrollo de Software</h3>
-            <p>Aplicaciones web a medida, paneles administrativos y sistemas para pymes.</p>
+          <h3>Desarrollo de Software</h3>
+          <p>
+            Aplicaciones web a medida, paneles administrativos y sistemas para
+            pymes.
+          </p>
         </div>
-
         <div class="card">
-            <h3>Ciberseguridad</h3>
-            <p>Capacitaciones y concientización para prevenir estafas digitales.</p>
+          <h3>Ciberseguridad</h3>
+          <p>
+            Capacitaciones y concientización para prevenir estafas digitales.
+          </p>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="about">
-    <h2>Sobre Nosotros</h2>
-    <p>
-        RRS Consulting Software es una consultora formada por profesionales en programación,
-        orientada a brindar soluciones tecnológicas claras, accesibles y escalables.
-        Nuestro enfoque es práctico, realista y orientado a necesidades concretas.
-    </p>
-</section>
+    <section class="section">
+      <h2>¿A quién ayudamos?</h2>
+      <div class="targets">
+        <div class="card">
+          <h3>Pymes</h3>
+          <p>Soluciones tecnológicas para mejorar procesos.</p>
+        </div>
+        <div class="card">
+          <h3>Escuelas</h3>
+          <p>Capacitación y sistemas de gestión.</p>
+        </div>
+        <div class="card">
+          <h3>Comercios</h3>
+          <p>Sistemas simples para control y ventas.</p>
+        </div>
+        <div class="card">
+          <h3>Organizaciones</h3>
+          <p>Herramientas digitales accesibles y seguras.</p>
+        </div>
+      </div>
+    </section>
 
-<section class="contact" id="contacto">
-    <h2>Contacto</h2>
-    <p>Contanos tu necesidad y nos comunicamos a la brevedad.</p>
+    <section class="section" id="metodo">
+      <h2>Metodología de trabajo</h2>
+      <div class="steps">
+        <div class="card">
+          <h3>1. Diagnóstico</h3>
+          <p>Analizamos la situación actual del cliente.</p>
+        </div>
+        <div class="card">
+          <h3>2. Propuesta</h3>
+          <p>Soluciones claras, realistas y viables.</p>
+        </div>
+        <div class="card">
+          <h3>3. Desarrollo</h3>
+          <p>Implementación técnica o solución del problema.</p>
+        </div>
+        <div class="card">
+          <h3>4. Soporte</h3>
+          <p>Acompañamiento y mejoras continuas.</p>
+        </div>
+      </div>
+    </section>
 
-    <form onsubmit="enviarFormulario(event)">
-        <input type="text" placeholder="Nombre" required>
-        <input type="email" placeholder="Correo electrónico" required>
-        <textarea placeholder="Mensaje" required></textarea>
+    <section class="about" id="nosotros">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        RRS Consulting Software es una consultora formada por profesionales en
+        programación, orientada a brindar soluciones tecnológicas claras,
+        accesibles y escalables. Nuestro enfoque es práctico, realista y
+        orientado a necesidades concretas.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Nuestro equipo</h2>
+      <div class="team">
+        <div class="card">
+          <h3>Arquitectura y Backend</h3>
+          <p>
+            Diseño de sistemas, lógica de negocio y soluciones técnicas
+            complejas.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Frontend y Testing</h3>
+          <p>Interfaces, experiencia de usuario y pruebas funcionales.</p>
+        </div>
+        <div class="card">
+          <h3>Comunicación y Gestión</h3>
+          <p>Relación con clientes, planificación y contenidos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <h2>Contacto</h2>
+      <p>Contanos tu necesidad y te contactamos por WhatsApp.</p>
+
+      ```
+      <form onsubmit="enviarWhatsApp(event)">
+        <input type="text" id="nombre" placeholder="Nombre" required />
+        <input
+          type="email"
+          id="email"
+          placeholder="Correo electrónico"
+          required
+        />
+        <textarea id="mensaje" placeholder="Mensaje" required></textarea>
         <button type="submit">Enviar consulta</button>
-    </form>
-</section>
+      </form>
+      ```
+    </section>
 
-<footer>
-    <p>RRS Consulting Software</p>
-    <p>© 2026 – Todos los derechos reservados</p>
-</footer>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>RRS Consulting Software</h3>
+          <p>Soluciones tecnológicas para empresas y organizaciones.</p>
+        </div>
 
-<script>
-function scrollToContact() {
-    document.getElementById("contacto").scrollIntoView({ behavior: "smooth" });
-}
+        ```
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <p>Email: contacto@rrsconsulting.com</p>
+          <p>Ubicación: Entre Ríos, Argentina</p>
+        </div>
 
-function enviarFormulario(event) {
-    event.preventDefault();
-    alert("Mensaje enviado correctamente (modo prueba).");
-}
-</script>
+        <div class="footer-col">
+          <h4>Redes profesionales</h4>
+          <p>
+            <a href="#" target="_blank">LinkedIn</a>
+          </p>
+        </div>
+      </div>
 
-</body>
+      <div class="footer-bottom">
+        © 2026 – RRS Consulting Software – Todos los derechos reservados
+      </div>
+      ```
+    </footer>
+
+    <script>
+      function scrollToContact() {
+        document
+          .getElementById("contacto")
+          .scrollIntoView({ behavior: "smooth" });
+      }
+
+      function enviarWhatsApp(event) {
+        event.preventDefault();
+
+        const nombre = document.getElementById("nombre").value;
+        const email = document.getElementById("email").value;
+        const mensaje = document.getElementById("mensaje").value;
+
+        const numero = "5493430000000"; // ← CAMBIAR POR TU NÚMERO REAL
+
+        const texto = `Hola, soy ${nombre}.%0AEmail: ${email}.%0AMensaje: ${mensaje}`;
+
+        const url = `https://wa.me/${numero}?text=${texto}`;
+        window.open(url, "_blank");
+      }
+    </script>
+  </body>
 </html>
