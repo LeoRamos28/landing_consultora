@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RRS Consulting Software</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f6fa;
+            color: #1b1b1b;
+        }
+
+        /* NAVBAR */
+        header {
+            background: linear-gradient(135deg, #0a1f44, #0d3c8f);
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .logo-main {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            letter-spacing: 3px;
+            opacity: 0.8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #0a1f44, #0d3c8f);
+            color: white;
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: auto;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: linear-gradient(90deg, #ff8c00, #ffd166);
+            border: none;
+            padding: 14px 28px;
+            border-radius: 30px;
+            color: #0a1f44;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .section {
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #0a1f44;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            text-align: left;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #0d3c8f;
+        }
+
+        .about {
+            background: white;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* CONTACTO */
+        .contact {
+            background: #0a1f44;
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .contact form {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .contact textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        .contact button {
+            background: linear-gradient(90deg, #ff8c00, #ffd166);
+            border: none;
+            padding: 12px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #06142c;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-main">RRS</div>
+        <div class="logo-sub">SOFTWARE CONSULTING</div>
+    </div>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Soluciones tecnológicas para empresas</h1>
+    <p>
+        Desarrollo de software, soporte técnico y capacitación en ciberseguridad
+        para pymes, instituciones y organizaciones.
+    </p>
+    <button class="btn" onclick="scrollToContact()">Solicitar asesoramiento</button>
+</section>
+
+<section class="section">
+    <h2>Servicios</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Soporte Técnico</h3>
+            <p>Análisis de sistemas, detección de fallas y soluciones técnicas.</p>
+        </div>
+
+        <div class="card">
+            <h3>Desarrollo de Software</h3>
+            <p>Aplicaciones web a medida, paneles administrativos y sistemas para pymes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ciberseguridad</h3>
+            <p>Capacitaciones y concientización para prevenir estafas digitales.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <h2>Sobre Nosotros</h2>
+    <p>
+        RRS Consulting Software es una consultora formada por profesionales en programación,
+        orientada a brindar soluciones tecnológicas claras, accesibles y escalables.
+        Nuestro enfoque es práctico, realista y orientado a necesidades concretas.
+    </p>
+</section>
+
+<section class="contact" id="contacto">
+    <h2>Contacto</h2>
+    <p>Contanos tu necesidad y nos comunicamos a la brevedad.</p>
+
+    <form onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar consulta</button>
+    </form>
+</section>
+
+<footer>
+    <p>RRS Consulting Software</p>
+    <p>© 2026 – Todos los derechos reservados</p>
+</footer>
+
+<script>
+function scrollToContact() {
+    document.getElementById("contacto").scrollIntoView({ behavior: "smooth" });
+}
+
+function enviarFormulario(event) {
+    event.preventDefault();
+    alert("Mensaje enviado correctamente (modo prueba).");
+}
+</script>
+
+</body>
+</html>
